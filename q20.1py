@@ -1,0 +1,8 @@
+l1[1,2,5,7,10]
+l2=[8,12,9,20,50]
+for i in range(5):
+     result=l1[i] + l2[i]
+     add_list(append)(result)
+print(add_list)
+
+
